@@ -1,0 +1,5 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 220'>
+<ellipse cx='60' cy='60' rx='30' ry='40' fill='#ff4d6d'/><line x1='60' y1='100' x2='60' y2='200' stroke='white'/>
+<ellipse cx='130' cy='80' rx='30' ry='40' fill='#4dabf7'/><line x1='130' y1='120' x2='130' y2='200' stroke='white'/>
+<ellipse cx='200' cy='60' rx='30' ry='40' fill='#69db7c'/><line x1='200' y1='100' x2='200' y2='200' stroke='white'/>
+</svg>
